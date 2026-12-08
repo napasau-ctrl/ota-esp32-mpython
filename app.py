@@ -1,1 +1,2 @@
-print("HelloWorld V.2")
+def run():
+  print("HelloWorld V.2")
